@@ -1,0 +1,23 @@
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+.sf/
+mobile-tmp/
+
+# native folders are generated (CNG)
+/mobile/ios
+/mobile/android
+
+# secrets
+.env
+.env.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+*.log
+.DS_Store
